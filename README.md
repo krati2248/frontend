@@ -1,16 +1,42 @@
-# React + Vite
+# Text Summarizer Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application that allows users to paste or upload text and instantly generate concise, meaningful summaries. The goal is to help users save time by extracting the essential information from large text blocks.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Frontend
 
-## React Compiler
+React.js
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Axios
 
-## Expanding the ESLint configuration
+React Router
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tailwind
+
+## Features (Ongoing)
+### Completed
+
+Basic UI for Text Input
+
+Submit button UI
+
+MongoDB model created
+
+### In Progress
+
+Text Summarization API
+
+Storing Summaries
+
+Displaying results on UI
+
+## UI Screenshots
+
+### Home page
+
+<img width="1847" height="977" alt="image" src="https://github.com/user-attachments/assets/adcd1ba0-153e-441f-891f-a248c1fb5306" />
+
+### Login page
+
+<img width="1860" height="872" alt="image" src="https://github.com/user-attachments/assets/be4cf824-7e32-47bb-a4be-97eaa95dc4d3" />
